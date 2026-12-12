@@ -44,13 +44,14 @@ footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 3px solid #1E6BFF;
 <header><nav><a href="privacy" aria-current="page">Privacy</a><a href="terms">Terms</a><a href="support">Support</a></nav></header>
 <main>
 <h1>Privacy Policy for Speaker Cleaner</h1>
-<p><strong>Last updated: 3 November 2026</strong></p>
-<p>Speaker Cleaner (shown on Google Play as Clean Speaker: Water Eject) is an Android app that plays special tones and vibration patterns to help push water and dust out of your phone speaker. It also has a tone generator, a vibration cleaner, a left and right speaker test and a decibel meter. This page explains what information the app handles, why, and what choices you have. It applies to the app with package com.cleanspeaker.watereject, published on Google Play by Billionweb.</p>
+<p><strong>Last updated: 12 December 2026</strong></p>
+<p>Speaker Cleaner (shown on Google Play as Clean Speaker: Water Eject) is an Android app that plays special tones and vibration patterns to help push water and dust out of your phone speaker. It also has a volume booster, a tone generator, a vibration tool, a full speaker test and a decibel meter. This page explains what information the app handles, why, and what choices you have. It applies to the app with package com.cleanspeaker.watereject, published on Google Play by Billionweb.</p>
 
 <h2>The short version</h2>
 <ul>
 <li><strong>Audio is never recorded.</strong> The microphone is used only by the Decibel Meter, only while you have it running. Sound is turned into a single loudness number in the phone's memory, ten times a second, and is then thrown away. It is never saved, never sent to us and never shared with anyone.</li>
-<li><strong>The cleaning tones need no permission.</strong> Remove Water, Clean Dust, Sonic Frequency and Speaker Test only play sound. While a clean runs, the app raises the media volume and puts it back when the clean ends or stops.</li>
+<li><strong>The cleaning tones need no permission.</strong> Water Remover, Dust Cleaner, Any Tone and Full Speaker Test only play sound. While a clean runs, the app raises the media volume and puts it back when the clean is paused, ends or stops.</li>
+<li><strong>The Volume Booster only makes sound louder.</strong> It runs only after you turn it on, shows a notification while it is on, and you can turn it off there. The app never receives, records or sends the sound it makes louder.</li>
 <li><strong>No camera, no photos, no files, no contacts, no location.</strong></li>
 <li><strong>There is no account.</strong> You never sign in, and we never ask for your name, email address or phone number.</li>
 <li>We use Google Firebase to count how the app is used and to receive crash reports, and Google AdMob to show ads in the free version. These receive device and usage information described below, and never any audio.</li>
@@ -67,21 +68,24 @@ footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 3px solid #1E6BFF;
 <div class="tablewrap"><table>
 <tr><th>Permission</th><th>Why the app needs it</th></tr>
 <tr><td>Microphone</td><td>Only for the Decibel Meter, while it runs. Sound becomes a loudness number in memory and is never recorded, saved or sent anywhere.</td></tr>
-<tr><td>Vibrate</td><td>For the Vibration Cleaner and the vibration pulses during a clean.</td></tr>
+<tr><td>Vibrate</td><td>For Vibration and the vibration pulses during a clean.</td></tr>
+<tr><td>Change audio settings</td><td>Only for the Volume Booster, to make the sound your phone plays louder.</td></tr>
+<tr><td>Foreground service (media playback)</td><td>Only for the Volume Booster, so it keeps working while you use other apps. It runs only after you turn the booster on and stops when you turn it off.</td></tr>
+<tr><td>Notifications</td><td>Only for the Volume Booster: a notification shows that it is on and has a Turn off button. Asked once, the first time you turn the booster on. The booster works without it.</td></tr>
 <tr><td>Internet and network state</td><td>To load ads in the free version, to check your subscription with Google Play, and to send analytics and crash reports. Cleaning works without a connection.</td></tr>
-<tr><td>Google Play Billing</td><td>To sell and restore the Premium subscription.</td></tr>
+<tr><td>Google Play Billing</td><td>To sell and restore Premium.</td></tr>
 <tr><td>Advertising ID</td><td>Used by Google AdMob and Firebase as described below, subject to your consent choices.</td></tr>
 </table></div>
 
 <h2>Information that stays on your device</h2>
-<p>Your language and your last chosen tone are stored only in the app's private storage on your device. Nothing of this is stored on a server, sent to us or shared with anyone. If you contact support from the app, your own email app opens and you decide what to send us.</p>
+<p>Your language, your last chosen tone, your Volume Booster level, whether the hearing warning and permission questions were already shown, and when the app may next ask for a rating are stored only in the app's private storage on your device. Nothing of this is stored on a server, sent to us or shared with anyone. If you contact support from the app, your own email app opens and you decide what to send us.</p>
 
 <h2>Information collected by services we use</h2>
 <div class="tablewrap"><table>
 <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
-<tr><td>Google Firebase Analytics</td><td>App events such as opening the app, opening a tool, starting and finishing a clean (water or dust, quick or deep), whether the subscription screen was shown, and the purchase result; an app instance identifier; device model, Android version, language and approximate country; and, where you consent or consent is not required, the advertising identifier.</td><td>To understand which features are used, to improve the app, and to measure which of our ads lead to installs and subscriptions.</td></tr>
+<tr><td>Google Firebase Analytics</td><td>App events such as opening the app, opening a tool, starting and finishing a clean (water or dust, soft, normal or strong), whether the subscription screen was shown, and the purchase result; an app instance identifier; device model, Android version, language and approximate country; and, where you consent or consent is not required, the advertising identifier.</td><td>To understand which features are used, to improve the app, and to measure which of our ads lead to installs and subscriptions.</td></tr>
 <tr><td>Google Firebase Crashlytics</td><td>Crash reports: the stack trace, device model, Android version, app version and an installation identifier.</td><td>To find and fix crashes.</td></tr>
-<tr><td>Google AdMob and the Google User Messaging Platform</td><td>The advertising identifier, IP address, device and app information, ad interactions, and your consent choice.</td><td>To show banner and full screen ads in the free version, to limit how often they appear, to prevent fraud, and to record your consent choice.</td></tr>
+<tr><td>Google AdMob and the Google User Messaging Platform</td><td>The advertising identifier, IP address, device and app information, ad interactions, and your consent choice.</td><td>To show banner, full screen and native ads in the free version, to limit how often they appear, to prevent fraud, and to record your consent choice.</td></tr>
 <tr><td>Google Play Billing</td><td>Your purchase and subscription status. Payment details stay with Google.</td><td>To unlock Premium and to restore it on a new device.</td></tr>
 </table></div>
 <p>Analytics events and crash reports never contain audio. Test builds of the app send no analytics and no crash reports.</p>
@@ -91,7 +95,7 @@ footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 3px solid #1E6BFF;
 <p>The free version shows ads. Premium shows no ads. If you are in the European Economic Area, the United Kingdom or Switzerland, Google's consent form asks whether ads may be personalised and whether your data may be used for advertising and measurement. Until you choose, ads are not requested. You can review or change your choice at any time in the app's Settings under Ad privacy. Elsewhere, you can reset or delete your advertising identifier in Android settings under Privacy, Ads.</p>
 
 <h2>Subscriptions</h2>
-<p>Premium is a weekly subscription sold through Google Play. Google Play processes the payment and tells the app whether a subscription is active. We receive no card details, no billing address and no name. You manage or cancel the subscription in the Google Play Store under Payments and subscriptions.</p>
+<p>Premium is sold through Google Play as a monthly subscription or a one time payment. If you already have the weekly subscription, you keep it until you cancel. Google Play processes the payment and tells the app whether you have Premium. We receive no card details, no billing address and no name. You manage or cancel the subscription in the Google Play Store under Payments and subscriptions.</p>
 
 <h2>Sharing</h2>
 <p>We do not sell your personal information. Information is shared only with the Google services listed above, which act on our behalf or under their own terms as described. These providers may process information outside your country under their own safeguards. Audio is never shared with anyone, because it never leaves your phone.</p>
